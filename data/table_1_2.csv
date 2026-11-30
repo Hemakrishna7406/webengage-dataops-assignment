@@ -1,0 +1,17 @@
+Table 1
+customer_id,vendor_name,region,mrr,status
+C101,Tech Corp,North,1200,Active
+C102,Apex Logistics,West,450,Active
+C103,Nexus Retail,South,800,Churned
+C104,Horizon Health,East,1500,Active
+C105,Stellar Media,North,300,Active
+C106,Omega Global,West,2200,Active
+
+Table 2
+order_id,customer_id,vendor_name,submitted_qty,delivered_qty,total_cost
+ORD-001,C101,Alpha Supplies,100,100,$500
+ORD-002,C102,Beta Logistics,250,200,"$1,250"
+ORD-003,C101,Alpha Supplies,150,120,$750
+ORD-004,C104,Gamma Paper,500,500,"$2,000"
+ORD-005,C102,Alpha Supplies,300,270,"$1,350"
+ORD-006,C105,Beta Logistics,80,80,$400
